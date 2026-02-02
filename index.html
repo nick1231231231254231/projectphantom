@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Railway Starter Site</title>
+  <meta name="description" content="A simple, fast starter website ready to deploy on Railway." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #12172a;
+      --accent: #7c8cff;
+      --text: #e6e8ff;
+      --muted: #aab0ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(1200px 600px at 10% -10%, #1b235a, transparent), var(--bg);
+      color: var(--text);
+    }
+    header {
+      padding: 64px 24px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+    header p {
+      max-width: 640px;
+      margin: 0 auto 24px;
+      color: var(--muted);
+    }
+    .cta {
+      display: inline-flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .btn {
+      padding: 14px 22px;
+      border-radius: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid transparent;
+    }
+    .btn.primary {
+      background: linear-gradient(135deg, var(--accent), #9aa5ff);
+      color: #0b0f19;
+    }
+    .btn.secondary {
+      border-color: #2a2f55;
+      color: var(--text);
+      background: rgba(255,255,255,0.03);
+    }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01)), var(--card);
+      border: 1px solid #1f2550;
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+    .card p {
+      color: var(--muted);
+      margin: 0;
+    }
+    footer {
+      text-align: center;
+      padding: 32px 16px;
+      color: #9aa0ff;
+      font-size: 0.9rem;
+      border-top: 1px solid #1f2550;
+    }
+    code {
+      background: #0e1430;
+      padding: 4px 8px;
+      border-radius: 8px;
+      color: #cfd4ff;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Railway‑Ready Website 🚄</h1>
+    <p>A clean, fast static site you can deploy to Railway in under a minute. Customize the text, push to GitHub, and you’re live.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://railway.app" target="_blank" rel="noreferrer">Deploy on Railway</a>
+      <a class="btn secondary" href="#how">How it works</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <h3>⚡ Fast & Simple</h3>
+      <p>Pure HTML + CSS. No build step, no framework, instant load times.</p>
+    </div>
+    <div class="card">
+      <h3>🧱 Easy to Edit</h3>
+      <p>Open <code>index.html</code>, change text/colors, push updates anytime.</p>
+    </div>
+    <div class="card">
+      <h3>🌍 Railway Friendly</h3>
+      <p>Works as a static site or behind a Node/Express server if you expand later.</p>
+    </div>
+
+    <div class="card" id="how">
+      <h3>🚀 Deploy Steps</h3>
+      <p style="margin-bottom:8px">1. Create a GitHub repo<br>
+      2. Add this file as <code>index.html</code><br>
+      3. Go to Railway → New Project → Deploy from GitHub<br>
+      4. Done 🎉</p>
+      <p>If Railway asks for a server, add a simple Node.js wrapper.</p>
+    </div>
+  </main>
+
+  <footer>
+    Built for Railway • Customize freely
+  </footer>
+</body>
+</html>
